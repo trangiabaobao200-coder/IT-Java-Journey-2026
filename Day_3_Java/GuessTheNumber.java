@@ -6,11 +6,11 @@ public class GuessTheNumber {
     public static void main(String[] args) {
         int randNumber = rand_num();
 
-        System.out.println(randNumber);
-        number_checker(randNumber);
+        //System.out.println(randNumber);
+        guess_number(randNumber);
     }
 
-    public static boolean number_checker(int rand) {
+    public static void guess_number(int rand) {
         int attempt = 7;
 
         while (attempt != 0) {
@@ -24,11 +24,9 @@ public class GuessTheNumber {
                 System.out.printf("Your number is lower than the target. Try again. (attempt %d)\n", attempt);
             } else {
                 System.out.println("That's correct! Very nice.");
-                return true;
             }
         }
         System.out.println("Out of attempts. Game over!");
-        return false;
     }
 
     public static int rand_num() {
@@ -38,9 +36,6 @@ public class GuessTheNumber {
         max = 100;
 
         int getANumber = rand.nextInt(max - min + 1);
-
-        // System.out.println("Random number: ");
-        // System.out.println(getANumber);
         return getANumber;
     }
     public static int input(){
